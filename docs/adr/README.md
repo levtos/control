@@ -14,5 +14,11 @@ Svelte 5, Vite, TypeScript, typed REST/WebSocket contracts, static bundle, and
 thin gateway. The active tracking Issue is
 [Levtos/control#17](https://github.com/Levtos/control/issues/17).
 
+The current decision for the unicorn engines is [ADR 0003](0003-gehege-app.md):
+one shared Home Assistant app (working name "Gehege") for all engines, Cosmo
+and the umbrella UX; Traber stays the only integration in Core. It partially
+supersedes ADR 0001 for the Gehege and is tracked in
+[Levtos/control#76](https://github.com/Levtos/control/issues/76).
+
 The verified stable Core Contracts release is `v0.1.1`. References to
 `0.2.0-alpha.1` describe historical planning, not the current stable state.
