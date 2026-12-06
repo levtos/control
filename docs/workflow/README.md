@@ -31,6 +31,7 @@ The original process decision is recorded in
 ## Documents
 
 - [Working rules for agents](working-rules.md) — autonomy, retries, hard stops, Issue format
+- [Collaboration rules](collaboration-rules.md) — role split, decisions on GitHub, assignments, betas, stability first
 - [Operating model](operating-model.md)
 - [Transparency rules](transparency-rules.md)
 - [Project Memory](project-memory.md)
