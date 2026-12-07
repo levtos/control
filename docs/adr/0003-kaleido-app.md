@@ -71,6 +71,14 @@
       (neuester Wert gewinnt); der Sendeweg drosselt und bündelt.
    4. Die Latenz wird je Modul von Anfang an gemessen und in der Diagnose
       angezeigt.
+   5. Speichern nach den Prisma-Learnings: Kaleido nutzt PostgreSQL (wie
+      Prisma). Jedes Modul besitzt seine eigenen Tabellen (eigenes Schema bzw.
+      Präfix), keine gemeinsame Sammeltabelle. Gespeichert wird zeilenweise:
+      ein Eintrag ist eine Zeile, eine Änderung schreibt nur die geänderte
+      Zeile. Keine ganzen Zustände oder Kataloge als JSON-Block, kein
+      Neuschreiben ganzer Bestände. Laufende Werte werden gebündelt
+      geschrieben, nicht bei jeder Zustandsänderung einzeln. Der Start lädt
+      nur, was das Modul braucht, ohne lange Migrationsläufe.
    Wird ein Modul rechenintensiv, bekommt es einen eigenen Prozess. Die
    Sprachfrage wird nur neu geöffnet, wenn diese Regeln eingehalten sind und
    gemessene Latenzen die Ziele trotzdem verfehlen. Go und Rust wurden
