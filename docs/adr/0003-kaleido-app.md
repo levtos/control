@@ -56,6 +56,25 @@
    von Kaleido über Ingress bereitgestellt und wie Prisma mit React gebaut.
    Prisma behält seine eigene Oberfläche; die Umbrella-UX verlinkt darauf und
    baut sie nicht nach.
+6. **Sprache Python** (Entscheidung Benni 07.12.2026). Kaleido wird wie Prisma
+   und Traber in Python (asyncio) gebaut. Grundlage: Home Assistant Core
+   (Python 3.14) verarbeitet alle 1.894 Entitäten der Wohnung mit im Mittel
+   ≈ 2,6 % eines CPU-Kerns (gemessen 07.12.2026 über ≈ 5,5 Stunden); Kaleidos
+   Last, auch mit 20–26 Modulen, liegt weit darunter. Grenzen setzen eher die
+   Funknetze und das Design als die Sprache. Verbindliche Bauregeln ab dem
+   ersten Modul:
+   1. Auf der Event-Loop wird nicht lange gerechnet; rechenintensive Arbeit
+      läuft in einem eigenen Prozess. Schwere Wahrheiten berechnet Prisma.
+   2. Nur Änderungen werden verarbeitet; kein Neuberechnen oder Speichern
+      ganzer Bestände.
+   3. Jedes Modul hat eine eigene Aufgabe mit begrenzter Warteschlange
+      (neuester Wert gewinnt); der Sendeweg drosselt und bündelt.
+   4. Die Latenz wird je Modul von Anfang an gemessen und in der Diagnose
+      angezeigt.
+   Wird ein Modul rechenintensiv, bekommt es einen eigenen Prozess. Die
+   Sprachfrage wird nur neu geöffnet, wenn diese Regeln eingehalten sind und
+   gemessene Latenzen die Ziele trotzdem verfehlen. Go und Rust wurden
+   erwogen und für jetzt verworfen.
 
 ## Abgelöste Regeln
 
