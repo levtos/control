@@ -28,8 +28,9 @@
 
 1. **Kaleido-App.** Alle fachlichen Einhörner (u. a. Pinsel, Funkel, Schlummer,
    Kuschel, Träller) laufen gemeinsam in einer eigenständigen
-   Home-Assistant-App. Jedes Einhorn ist ein eigenes Modul (eigener Ordner)
-   mit klarer Grenze; Änderungen und Tests betreffen nur das jeweilige Modul.
+   Home-Assistant-App. Jedes Einhorn ist ein eigenes Modul mit klarer
+   Grenze, umgesetzt als Plugin mit eigenem Repo (Punkt 7); Änderungen und
+   Tests betreffen nur das jeweilige Modul.
    Eine App pro Einhorn bleibt ausgeschlossen.
 2. **Prisma bleibt getrennt.** Prisma ist die eigenständige App für die
    Wahrheit und wird nicht um Einhörner, den Sendeweg oder die Umbrella-UX erweitert.
@@ -56,6 +57,61 @@
    von Kaleido über Ingress bereitgestellt und wie Prisma mit React gebaut.
    Prisma behält seine eigene Oberfläche; die Umbrella-UX verlinkt darauf und
    baut sie nicht nach.
+6. **Sprache Python** (Entscheidung Benni 07.12.2026). Kaleido wird wie Prisma
+   und Traber in Python (asyncio) gebaut. Grundlage: Home Assistant Core
+   (Python 3.14) verarbeitet alle 1.894 Entitäten der Wohnung mit im Mittel
+   ≈ 2,6 % eines CPU-Kerns (gemessen 07.12.2026 über ≈ 5,5 Stunden); Kaleidos
+   Last, auch mit 20–26 Modulen, liegt weit darunter. Grenzen setzen eher die
+   Funknetze und das Design als die Sprache. Verbindliche Bauregeln ab dem
+   ersten Modul:
+   1. Auf der Event-Loop wird nicht lange gerechnet; rechenintensive Arbeit
+      läuft in einem eigenen Prozess. Schwere Wahrheiten berechnet Prisma.
+   2. Nur Änderungen werden verarbeitet; kein Neuberechnen oder Speichern
+      ganzer Bestände.
+   3. Jedes Modul hat eine eigene Aufgabe mit begrenzter Warteschlange
+      (neuester Wert gewinnt); der Sendeweg drosselt und bündelt.
+   4. Die Latenz wird je Modul von Anfang an gemessen und in der Diagnose
+      angezeigt.
+   5. Speichern nach den Prisma-Learnings: Kaleido nutzt PostgreSQL (wie
+      Prisma). Jedes Modul besitzt seine eigenen Tabellen (eigenes Schema bzw.
+      Präfix), keine gemeinsame Sammeltabelle. Gespeichert wird zeilenweise:
+      ein Eintrag ist eine Zeile, eine Änderung schreibt nur die geänderte
+      Zeile. Keine ganzen Zustände oder Kataloge als JSON-Block, kein
+      Neuschreiben ganzer Bestände. Laufende Werte werden gebündelt
+      geschrieben, nicht bei jeder Zustandsänderung einzeln. Der Start lädt
+      nur, was das Modul braucht, ohne lange Migrationsläufe.
+   Wird ein Modul rechenintensiv, bekommt es einen eigenen Prozess. Die
+   Sprachfrage wird nur neu geöffnet, wenn diese Regeln eingehalten sind und
+   gemessene Latenzen die Ziele trotzdem verfehlen. Go und Rust wurden
+   erwogen und für jetzt verworfen.
+7. **Plugin-Plattform** (Entscheidung Benni 08.12.2026, gegengeprüft mit
+   ChatGPT). Kaleido ist Infrastruktur; Fachlogik liegt ausschließlich in
+   Plugins, der Kern enthält keine.
+   - Jedes Plugin hat ein eigenes Repo mit eigener CI, Version und eigenem
+     Release. Funkel und Pinsel starten in neuen Repos;
+     `benni_light_policy` und `benni_scene_presets` bleiben bis zur
+     verifizierten Ablösung wartbar und werden danach archiviert.
+   - Plugins bauen gegen ein versioniertes SDK (eigenes Paket im
+     Kaleido-Repo) und importieren nur dieses. Gemeinsame Bibliotheken legt
+     das Runtime-Profil des Kerns fest; alle aktiven Plugins müssen
+     zueinander kompatibel sein, weil sie in einem Prozess laufen.
+   - Installation und Update laufen über Kaleido mit kontrolliertem
+     Neustart. Ein fehlgeschlagenes Update wird automatisch zurückgerollt,
+     auch wenn Kaleido dadurch nicht mehr vollständig startet.
+     Datenbankmigrationen sind nur rückwärtskompatibel erlaubt.
+   - Fehlerisolierung ist ein Ziel, keine Garantie: interner Monitor,
+     Stall-Wächter in eigenem Thread, Supervisor-Watchdog. Nicht eindeutig
+     zuzuordnende Ursachen gelten als `unknown`.
+   - Rechenintensive Plugins erhalten bei Bedarf einen Unterprozess im
+     Kaleido-Container, keine eigenen Container oder Apps.
+   - Gemeinsamer React-Rahmen; Plugins liefern deklarative Oberflächen oder
+     eigene Ansichten.
+   - PostgreSQL wie bei Prisma: derselbe Server, eigene Datenbank und Rolle,
+     Sicherung per `pg_dump` mit Restore-Test.
+
+   Details regelt das Lastenheft Grundgerüst. Maßstab für den Bau: zügig zu
+   einer nutzbaren Version, Qualität über Tests und Messwerte, keine
+   Absicherung gegen sehr unwahrscheinliche Fälle.
 
 ## Abgelöste Regeln
 
@@ -87,4 +143,5 @@
   betroffen ist.
 - Interner Aufbau von Traber (getrennte Postfächer je App, gebündeltes Senden)
   gegen den heutigen Traber-Code prüfen.
-- Zeitpunkt des Umzugs von Pinsel (heute `benni_scene_presets`) nach Kaleido.
+- Zeitpunkt der Ablösung von `benni_scene_presets` und `benni_light_policy`
+  durch die Plugins Pinsel und Funkel.
