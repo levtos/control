@@ -1,277 +1,328 @@
-# Bildprompts für die Herde
+# Bildprompts – Crystal Identity
 
-Die Motive folgen der [Legende von Kaleido](legende.md). Kopiere jeweils den vollständigen englischen Block in ChatGPT und lade die angegebenen Vorlagen hoch.
+Arbeitskanon 1.0. Grundlage: [Weltenbuch](weltenbuch.md), [Crystal Identity](crystal-identity.md). Alle Prompts eigenständig auf Englisch. Reihenfolge: Talpa, Orbis, Luma; dann Stilprüfung, erst danach übrige Figuren. Die bisherigen Vorlagen sind optionale Referenzen für Identität, nicht für das neue Rendering. Für die Maskottchen das freigegebene neue Markenlogo als Emblemreferenz verwenden. Bilder, Auflösung, Alpha und SVG separat prüfen; keine Asset-Freigabe durch den Prompt allein.
 
-1. **Icons zuerst erzeugen.** Lade pro Icon ein vorhandenes Herden-Icon als Vorlage für Form, Petrol-Kachel und Stil hoch, beispielsweise [das Funkel-Icon](../../assets/herde/funkel-icon.png). Für Kaleido liegt das Icon bereits vor.
-2. **Dann die Figuren erzeugen.** Lade das jeweils genannte vorhandene Figurenbild als Stil- und Aussehensvorlage und das fertige passende Icon als Vorlage für den Brust-Patch hoch. Bei Kaleido verwendest du das vorhandene Kaleido-Icon.
-3. **Bei Abweichungen neu erzeugen.** Verwende denselben Prompt und dieselben Vorlagen für eine neue Generierung. Bei nachträglichen Korrekturen geht die Transparenz häufig verloren.
+## Markenlogos (14 neue Entwurfsmotive + Kaleido-Bestand)
 
-## Icon-Prompts
 
 ### Professor Talpa
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center an excavation brush with a clear rock crystal set into the handle, next to a small hammer (clear, colorless rock crystal). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is clear rock crystal, elongated asymmetric quartz, cool pale blue-gray #BCCCDC. Surround it with two open analysis brackets around the quartz, visually expressing research scientist and director of Mount Prisma. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Orbis
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a courier bag with sealed letters visible at the top and a moonstone set into its clasp (milky white moonstone with a subtle blue sheen). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is milky oval moonstone cabochon, cool silver blue #9BA6C8. Surround it with two distinct intersecting signal orbits with small nodes, visually expressing digital librarian and information distributor. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Anima
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a magnifying glass with a tiny house in the lens and a carnelian in the handle (warm reddish-orange carnelian). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is warm orange carnelian #D87436, rounded triangular cut. Surround it with two concentric broken detection rings, visually expressing presence specialist. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Calora
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a thermostat dial with a simple cool-to-warm arc and a ruby set into its center (deep red ruby). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is deep ruby #C63360, wide cushion cut. Surround it with two opposing warm and cool airflow arcs, visually expressing indoor climate specialist. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Luma
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a light bulb with a citrine set inside the glass (yellow citrine). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is golden yellow citrine #C6A426, hexagonal faceted cut. Surround it with distinct outward fan of light rays, visually expressing lighting and color design specialist. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Umbra
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a pair of sunglasses with a peridot fitted into the frame (yellow-green peridot). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is olive green peridot #77983A, elongated rectangular cut. Surround it with two adjustable light-filter slats in an open frame, visually expressing shading and daylight specialist. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Somnus
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a twin-bell alarm clock with a sapphire set into its casing (rich blue sapphire). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is sapphire blue #4A78C2, soft teardrop cut. Surround it with crescent arc and small day star, visually expressing sleep and wake rhythm specialist. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Fabula
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a pair of over-ear headphones with an amethyst set into one earcup (violet amethyst). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is violet amethyst #9761CE, asymmetric octagonal cut. Surround it with sound wave and two distinct image-frame corners, visually expressing media and storytelling specialist. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Porta
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a large old key with a tiger’s-eye gemstone set into its bow (golden-brown banded tiger’s-eye). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is golden brown banded tiger eye #956637, oval polished stone. Surround it with open portal frame, visually expressing access and doorway specialist. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Mira
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a wall tablet in its holder with aqua screen tiles and an aquamarine set into the bezel (light blue-green aquamarine). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is aquamarine #269AA8, rectangular step cut. Surround it with compact three-dimensional projection frame, visually expressing young visualization enthusiast, learning rather than operating safety-critical systems. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Voltus
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a three-socket power strip with a sunstone set into the copper-colored switch (warm copper-orange sunstone). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is copper-orange sunstone #B87333, diamond-shaped cut. Surround it with two clearly branched energy paths, visually expressing experienced energy specialist. Keep the gemstone and function symbol equally recognizable.
 ```
 
 ### Kalenda
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a ring-bound appointment calendar with one day circled in jade green and jade set into the binding (green jade). Make the tool cream-colored and show its inset gemstone in its natural color. Use original artwork without known characters or real-person likenesses. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. The central gemstone is jade green #3FA98C, rounded polished stone. Surround it with time arc with three clear markers, visually expressing calendar and time planning specialist. Keep the gemstone and function symbol equally recognizable.
 ```
 
-### Prisma (App)
+### Prisma (App, Entwurf)
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a cream-colored mountain silhouette with clusters of distinct multicolored crystals jutting from its rock. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. A clearly recognizable mountain silhouette with a small cluster of multicolored crystals emerging from its rock. Preserve the mountain identity; do not use a triangular optical prism.
 ```
 
-### Cosmo (Oberfläche)
+### Cosmo (Oberflächenmotiv)
 
 ```text
-Generate a new 1254 × 1254 px PNG app icon. Use the uploaded icon as a style reference for a flat, clean, rounded petrol (#0F5C66) tile with genuinely transparent outer corners. Center a compact town skyline made of small colorful houses, optionally with a small lighthouse in the same flat style. Use simple shapes that read at small sizes. No characters, glow, text, letters, numerals, brand marks, triangular prism, light beam or rainbow on black. If another attempt is needed, generate a fresh image from this brief and the reference.
+Create an original square brand symbol for a sophisticated organic alien science-fiction civilization, circa 2300. Isolated artwork on a genuinely transparent alpha background, no tile, no colored backdrop, no white matte. Use a crisp distinctive silhouette, controlled gemstone faceting, subtle material depth, sparse technological lines and generous negative space. No characters, text, letters, numerals, external glow, cast shadow, gradients outside the object, brand imitation or contemporary household props. Make the motif distinguishable in grayscale and legible on both light and dark surfaces. Target 1254 by 1254 pixels; exact output size and alpha will be checked separately. A compact circular futuristic research campus with a central mountain and several distinct surrounding research institutes. No lighthouse or medieval houses.
 ```
 
-## Figuren-Prompts
+### Kaleido (Bestand)
+
+Bestehendes Sechseck unverändert verwenden. Kein Neugenerierungsauftrag.
+
+### Reduzierte Navigationszeichen
+
+Aus den freigegebenen Markenlogos vereinfachte echte SVG-Pfade ableiten; 16–32 px testen. Der Bildgenerator allein garantiert kein SVG. Form und Farbe nicht allein zur Zustandsanzeige verwenden.
+
+## Maskottchen (13 Einzelprompts)
 
 ### Professor Talpa
 
-**Vorlagen** · vorhandene Wuschel-Figur und Professor Talpa-Icon.
+Vorlage: Wuschel/Prisma; freigegebenes Professor Talpa-Emblem.
 
 ```text
-Generate a new, full-body portrait of Professor Talpa, an archaeologist excavating crystals at Mount Prisma. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show subtly masculine, around 30, of medium height, with a wild, voluminous, fluffy rainbow mane and a rainbow tail. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a leather-brown work vest with pockets over a dark shirt with rolled-up sleeves and sturdy charcoal trousers. Kneel beside an isolated hand-sized piece of rock, gently brushing an exposed clear crystal. Carry a small hammer at his belt. No wide-brimmed hat or whip Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: research scientist and director of Mount Prisma; male about 35, medium height and build. Biology: Prismara, pale pearl fur #EEE9E3; dark gray wild fluffy mane with subtle iridescent strands; lightly ridged pearlescent horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces an excavation brush with a clear rock crystal set into the handle, next to a small hammer (clear, colorless rock crystal). Set the clear, colorless rock crystal into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: curious focused expression, matte charcoal research jacket with pockets, dark trousers; one hand operating a compact crystalline analyzer, other relaxed. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: clear rock crystal, elongated asymmetric quartz, cool pale blue-gray #BCCCDC; two open analysis brackets around the quartz. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Kaleido
 
-**Vorlagen** · vorhandene Kaleido-Figur und Kaleido-Icon.
+Vorlage: Kaleido; freigegebenes Kaleido-Emblem.
 
 ```text
-Generate a new, full-body portrait of Kaleido, the calm avatar of the land. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show elegant, feminine, about 45, of medium height and graceful build, with a deep dark-petrol mane and tail, a chin-length bob with two thin braids tipped with tiny multicolored crystal shards. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a charcoal cardigan, dark blouse, dark trousers and a mosaic scarf. Look through a brass kaleidoscope with a mosaic of multicolored crystal shards set into its rim and open the other hand in welcome. Preserve the likeness in the supplied portrait and replace the braid-tip beads with shards Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: avatar of the planet, not a ruler or domain specialist; female about 45, medium height, graceful. Biology: mixed heritage, deep charcoal violet fur #343344; dark violet-black chin-length bob with two thin braids and subtle multicolored strands; broad dark pearlescent horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces the existing hexagon made of six red, orange, yellow, green, blue and violet triangles with cream dividers and a central cream dot. Keep the multicolored shards mounted in the brass kaleidoscope and braid tips. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: elegant dark tailored coat, subtle mosaic accents, trousers, open welcoming hand; small six-faceted crystalline optical instrument, composed expression. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: existing six-color hexagonal emblem, not a single gemstone; six existing red orange yellow green blue violet triangles separated by cream lines and a central dot. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Orbis
 
-**Vorlagen** · vorhandene Traber-Figur und Orbis-Icon.
+Vorlage: Traber; freigegebenes Orbis-Emblem.
 
 ```text
-Generate a new, full-body portrait of Orbis, a courier who carries news in both directions between the sun and Mount Prisma. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show subtly feminine, in her early twenties, tall and athletic with long legs, with a silver mane and tail with subtle iridescent multicolored highlights (#A7B1B8), with the mane tied into a high ponytail. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a petrol running shirt and charcoal running shorts over dark tights. Run to the right with a leather courier bag full of sealed letters and a moonstone mounted in the clasp Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: digital librarian and information distributor; female about 25, tall athletic build. Biology: Chromara, slate blue fur #677AA4; silver high ponytail; smooth cool silver horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a courier bag with sealed letters visible at the top and a moonstone set into its clasp (milky white moonstone with a subtle blue sheen). Set the milky white moonstone with a subtle blue sheen into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: functional matte graphite and blue civilian jacket and trousers, upright attentive stance; hand routing a compact branching crystalline interface, no courier bag. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: milky oval moonstone cabochon, cool silver blue #9BA6C8; two distinct intersecting signal orbits with small nodes. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Anima
 
-**Vorlagen** · vorhandene Schnüffel-Figur und Anima-Icon.
+Vorlage: Schnüffel; freigegebenes Anima-Emblem.
 
 ```text
-Generate a new, full-body portrait of Anima, a presence detective who finds out who is home. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show androgynous, about 40, medium height and slender, with a warm orange mane and tail (#E8893A), the mane combed back with a side part. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a dark sand trench coat with muted orange lining and dark trousers. Lean forward and peer to the left through a magnifying glass with a small house motif in the lens Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: presence specialist; nonbinary adult about 40, slender medium build, androgynous presentation. Biology: Chromara, muted violet fur #927CA9; dark violet swept-back side-parted mane; short slate horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a magnifying glass with a tiny house in the lens and a carnelian in the handle (warm reddish-orange carnelian). Set the warm reddish-orange carnelian into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: dark sand tailored field jacket, trousers, attentive posture, operating a small scanning crystal. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: warm orange carnelian #D87436, rounded triangular cut; two concentric broken detection rings. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Calora
 
-**Vorlagen** · vorhandene Kuschel-Figur und Calora-Icon.
+Vorlage: Kuschel; freigegebenes Calora-Emblem.
 
 ```text
-Generate a new, full-body portrait of Calora, the keeper of household warmth. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show subtly masculine and fatherly, about 50, of medium height and comfortably sturdy, with a raspberry-red mane and tail (#B8396B), with short, slightly tousled hair. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a deep burgundy knitted sweater, a petrol scarf and brown corduroy trousers. Hold the thermostat dial in both hands and smile warmly in three-quarter view Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: indoor climate specialist; male about 50, portly and strong, medium height. Biology: Terra, warm clay brown fur #BE9573; short dark chestnut-red mane; sturdy matte natural horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a thermostat dial with a simple cool-to-warm arc and a ruby set into its center (deep red ruby). Set the deep red ruby into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: comfortable matte burgundy technical knit and graphite trousers; relaxed warm smile, holding a compact climate field instrument with both hands. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: deep ruby #C63360, wide cushion cut; two opposing warm and cool airflow arcs. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Luma
 
-**Vorlagen** · vorhandene Funkel-Figur und Luma-Icon.
+Vorlage: Funkel + Pinsel; freigegebenes Luma-Emblem.
 
 ```text
-Generate a new, full-body portrait of Luma, a hands-on lighting specialist. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show subtly feminine, in her late twenties, tall, strong and practical, with a cool lemon-yellow mane and tail (#D9CB2E), with a thick braid over one shoulder. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a charcoal T-shirt and work trousers plus a leather apron and tool belt. Raise the bulb with one hand and rest the other on her hip. Keep the light inside the bulb only Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: lighting and color design specialist; female about 30, tall and muscular. Biology: Verdara, muted honey fur #E4D6A3; honey-brown mane with thick side braid; gently curved natural horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a light bulb with a citrine set inside the glass (yellow citrine). Set the yellow citrine into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: functional dark technical work jacket and trousers; confident stance, one hand raised operating a compact floating light-field instrument. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: golden yellow citrine #C6A426, hexagonal faceted cut; distinct outward fan of light rays. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Umbra
 
-**Vorlagen** · vorhandene Blinzel-Figur und Umbra-Icon.
+Vorlage: Blinzel; freigegebenes Umbra-Emblem.
 
 ```text
-Generate a new, full-body portrait of Umbra, the keeper of shade and blinds. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show subtly masculine, mid-twenties, medium height, with a muted moss-olive green mane and tail (#74873A), with medium-length hair and fringe sweeping over one eye. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a dark sand jacket and dark jeans. Glance to the right, raising a flat hand to shield his eyes from the sun while holding the sunglasses in his other hand Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: shading and daylight specialist; male about 28, athletic lean build. Biology: Verdara, olive fur #89986A; dark olive side-swept fringe; slender gently curved horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a pair of sunglasses with a peridot fitted into the frame (yellow-green peridot). Set the yellow-green peridot into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: relaxed dark sand and charcoal civilian jacket and trousers, casually operating a small crystal light filter, no sunglasses. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: olive green peridot #77983A, elongated rectangular cut; two adjustable light-filter slats in an open frame. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Somnus
 
-**Vorlagen** · vorhandene Schlummer-Figur und Somnus-Icon.
+Vorlage: Schlummer; freigegebenes Somnus-Emblem.
 
 ```text
-Generate a new, full-body portrait of Somnus, the keeper of sleep and wake-up routines. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show androgynous, explicitly a young adult around 20, tall and lanky, with a soft medium-blue mane and tail (#4A78C2), with messy bed hair sticking out beneath a nightcap. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: an oversized petrol pajama set with small moons, including pajama trousers and a matching nightcap. Tuck a pillow under one arm, hold the alarm clock on the same side, and rub one eye with the free hand. Use sleepy half-closed eyes Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: sleep and wake rhythm specialist; nonbinary young adult about 20, tall and lanky. Biology: Terra, warm pale sand fur #E1CBAC; messy dark blue-gray mane; short matte horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a twin-bell alarm clock with a sapphire set into its casing (rich blue sapphire). Set the rich blue sapphire into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: comfortable soft blue-gray civilian lounge layers and trousers, thoughtful calm expression, compact rhythm instrument in hand, no alarm clock or nightcap. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: sapphire blue #4A78C2, soft teardrop cut; crescent arc and small day star. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Fabula
 
-**Vorlagen** · vorhandene Träller-Figur und Fabula-Icon.
+Vorlage: Träller; freigegebenes Fabula-Emblem.
 
 ```text
-Generate a new, full-body portrait of Fabula, a storyteller for music, films, TV series and games. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show androgynous, early twenties, small and slender, with a violet mane and tail (#8E6CC8), with a short asymmetric haircut. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a charcoal bomber jacket with violet lining and dark jeans. Wear headphones around the neck, hold a popcorn bucket and sway gently to music Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: media and storytelling specialist; male about 24, small slender build, feminine expressive presentation. Biology: Chromara, muted lavender fur #C3A8C6; violet short asymmetric mane; finely ridged horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a pair of over-ear headphones with an amethyst set into one earcup (violet amethyst). Set the violet amethyst into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: stylish matte charcoal civilian jacket with subtle violet detail, trousers, playful confident pose, operating a compact audiovisual crystal, no headphones or popcorn props. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: violet amethyst #9761CE, asymmetric octagonal cut; sound wave and two distinct image-frame corners. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Porta
 
-**Vorlagen** · vorhandene Pförtchen-Figur und Porta-Icon.
+Vorlage: Pförtchen; freigegebenes Porta-Emblem.
 
 ```text
-Generate a new, full-body portrait of Porta, a watchful doorkeeper. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show subtly feminine, over 60, tall and very upright, with a warm brown mane and tail (#9A6B45), with a neat bun under a uniform cap. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a petrol doorkeeper uniform with brass buttons, a knee-length skirt, cap and reading glasses. Turn a large old key in the air as if opening a lock Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: access and doorway specialist; female about 65, tall upright mature build. Biology: Terra, deep earthy brown fur #61463B; dark brown neat bun with silver streaks; straight dark horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a large old key with a tiger’s-eye gemstone set into its bow (golden-brown banded tiger’s-eye). Set the golden-brown banded tiger’s-eye into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: elegant practical tailored graphite access specialist jacket and trousers or knee-length skirt; dignified posture, holding a compact crystalline access seal, no antique key. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: golden brown banded tiger eye #956637, oval polished stone; open portal frame. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Mira
 
-**Vorlagen** · vorhandene Tabby-Figur und Mira-Icon.
+Vorlage: Tabby; freigegebenes Mira-Emblem.
 
 ```text
-Generate a new, full-body portrait of Mira, the young wall-tablet specialist. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show a boy around ten, the smallest member of the herd, with natural school-age proportions, with a bright screen-like aqua mane and tail (#45BFC2), short hair with a sticking-up cowlick. Use clean modern animated-film styling, soft light, and natural school-age proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a charcoal hoodie with aqua drawstrings and petrol cargo shorts. Sit cross-legged, leaning over the handheld tablet and looking down to the right with a fascinated, focused grin. Keep both hooves visible Use subdued petrol, charcoal, leather brown or dark sand as base tones and keep the specified shorts. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: young visualization enthusiast, learning rather than operating safety-critical systems; boy about 10, age-appropriate school-age proportions, small. Biology: mixed heritage, pale silver-blue fur #CDD5DF; short dark aqua mane with cowlick; small matte horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a wall tablet in its holder with aqua screen tiles and an aquamarine set into the bezel (light blue-green aquamarine). Set the light blue-green aquamarine into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: ordinary comfortable hoodie and cargo trousers, fascinated friendly expression, exploring a small safe educational projection instrument; no adult pose. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: aquamarine #269AA8, rectangular step cut; compact three-dimensional projection frame. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Voltus
 
-**Vorlagen** · vorhandene Pluggy-Figur und Voltus-Icon.
+Vorlage: Pluggy; freigegebenes Voltus-Emblem.
 
 ```text
-Generate a new, full-body portrait of Voltus, a conscientious retired master electrician. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted copper horn, brown eyes, and visible bare hooves. Show masculine, about 70, medium height, comfortably portly, with a short, neatly combed steel-gray mane and tail with copper streaks and a short gray beard. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a leather-brown knit cardigan with elbow patches and wooden buttons, a petrol shirt and bow tie, and charcoal trousers. Check a list on a clipboard with a pencil. Clip a sealed letter from the courier to the clipboard and tuck the power strip under one arm with its switch visible Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: experienced energy specialist; male about 70, comfortably portly, mature face. Biology: Prismara, steel gray fur #9CAABF; steel gray mane and short beard with subtle copper streaks; matte copper-colored horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a three-socket power strip with a sunstone set into the copper-colored switch (warm copper-orange sunstone). Set the warm copper-orange sunstone into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: comfortable matte textured cardigan and dark trousers with subtle technical seam details; checking a compact crystalline energy interface, no power strip or paper clipboard. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: copper-orange sunstone #B87333, diamond-shaped cut; two clearly branched energy paths. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
 ```
 
 ### Kalenda
 
-**Vorlagen** · vorhandene Callie-Figur und Kalenda-Icon.
+Vorlage: Callie; freigegebenes Kalenda-Emblem.
 
 ```text
-Generate a new, full-body portrait of Kalenda, the keeper of appointments. Use the uploaded herd character as the style and likeness reference and the uploaded icon as the reference for the embroidered patch on the left chest. Give the character an upright humanoid body with hands, a unicorn head, cream-white fur, a twisted golden horn, brown eyes, and visible bare hooves. Show feminine, in her mid-thirties, tall, strong and curvy, with a silver mane and tail with jade-green streaks (#3FA98C), long full waves with a side part. Use clean modern animated-film styling, soft light, and natural teen or adult proportions. Avoid chibi and baby proportions.
+Create an original full-body portrait of an intelligent anthropomorphic alien unicorn from the technologically advanced planet Kaleido, circa 2300. Upright humanoid anatomy with believable hands, equine head with expressive natural eyes, one horn, mane, tail and visible hooves. Premium semi-realistic science-fiction character concept art, detailed natural matte fur and realistic textiles, friendly but mature visual language, natural proportions appropriate to the stated age. No cute toy look, plastic gloss, oversized cartoon eyes, sexualization, armor or recognizable franchise styling. The old character reference, if supplied, guides individual hairstyle and personality only, not white fur, old props or rendering style.
 
-Outfit and pose: a charcoal blazer, a petrol blouse with colorful floral embroidery, small gold hoop earrings and dark trousers. Look down at the open appointment planner in three-quarter view to the left, smile knowingly and circle a day with a pen Use subdued petrol, charcoal, leather brown or dark sand as base tones with trousers or a skirt. Keep the mane color to small clothing accents and retain the specified outfit details. No cream, white or light beige clothing, stripes or brand-like logos.
+Character: calendar and time planning specialist; female about 38, tall curvy build. Biology: Verdara, dark sage green fur #657B59; long dark jade wavy mane with side part; smooth elegant horn. Treat ancestry and job identity as independent, and make the face individually recognizable.
 
-The patch reproduces a ring-bound appointment calendar with one day circled in jade green and jade set into the binding (green jade). Set the green jade into the actual tool in the same place shown by the patch motif. Keep gemstones attached and avoid loose gems.
+Clothing, pose and expression: tailored dark blazer and muted organic-pattern blouse with trousers, small tasteful earrings, confident expression, operating a compact time-axis instrument, no paper calendar. Use contemporary-to-this-world civilian fabrics, understated organic technology and individual styling rather than a standard uniform.
 
-Output a transparent PNG with the full silhouette in frame, including the hooves. No backdrop, floor, cast shadow, halo, glow around the character, text, lettering, known characters, real-person likenesses, or triangular-prism rainbow cover imagery. If another attempt is needed, generate a fresh image from this brief and the references.
+Professional signature: jade green #3FA98C, rounded polished stone; time arc with three clear markers. Integrate the professional symbol in a small wearable emblem based on the approved supplied icon and in the handheld or compact floating instrument. The horn is a natural biological feature, not the professional emblem. Keep any local light effect confined to the instrument.
+
+Output an isolated full-body character on truly transparent alpha, portrait 2:3, target 1024 by 1536 pixels or larger at the same ratio. Entire horn, mane, tail, both hooves and instrument inside frame with margin. No floor, scenery, background, cast shadow, external glow, text, or logos other than the approved character emblem. Original artwork.
+```
+
+## Optionale Weltmotive (keine neuen App-Logos)
+
+### Kaleido-Kern und Transmissionskristall
+
+```text
+Create a cinematic wide 16:9 cutaway of a small living alien planet called Kaleido, a hopeful organic technological civilization circa 2300. Show a deep central crystalline network with six interlinked radial facets and a vast organically grown transmission spire reaching from the interior to the surface and communicating into space. Distinguish the separate mountain research center on the surface from the planetary core. Natural landscapes, elegant restrained colored crystal light, realistic materials, no medieval buildings, no lighthouse, no giant dish, no text. Original science-fiction concept art.
+```
+
+### Atlas
+
+```text
+Create an original cinematic wide science-fiction illustration showing a gigantic artificial satellite megastructure roughly the size of Jupiter dwarfing a much smaller inhabited planet. The station is a constructed segmented sphere with visible technical assemblies and a restrained luminous communication network, not a star, moon or gas giant. Show a small transmission signal linking it to the planet. No faces, text, logos, destructive weapons or recognizable franchise imagery. Hopeful sophisticated organic futurism.
+```
+
+### Cosmo und Prisma
+
+```text
+Create an original cinematic 16:9 establishing shot of a thriving futuristic research city built around a mountain called Prisma on an alien planet circa 2300. Individual research institutes and residential areas surround the mountain, connected by elegant walkways and subtle crystalline data channels. Show a visibly separate information library near the mountain entrance and natural gardens between buildings. Sophisticated organic architecture, realistic soft light and materials. No medieval village, no lighthouse, no text. The city is a shared campus, not a command hierarchy.
 ```

@@ -1,125 +1,61 @@
 # Die Legende von Kaleido
 
-Es war einmal eine Sonne, die hieß Home Assistant. Sie schien jeden Tag über das ganze Land, und ihr Licht kam überall hin. Aber es war weißes Licht. Man sah ihm nicht an, was es bedeutete: Ob jemand zu Hause war, ob es Abend wurde, ob ein Fenster offen stand – alles steckte darin, aber durcheinander.
+## Der Planet der tausend Wahrheiten
 
-Mitten im Land stand ein Berg, der hieß Prisma. Jeden Abend wurde das Licht des Tages im Berg zu Stein, und so wuchs der Berg ein kleines Stück. Tief in seinem Inneren lagen Kristalle in allen Farben. Und selbst wenn die Sonne einmal hinter Wolken verschwand, fiel Regen auf den Berg und ließ ihn weiterwachsen.
+Es war einmal, viele Lichtjahre von der Erde entfernt, ein kleiner Planet namens Kaleido. Aus dem Weltraum sah man seine Ozeane, die grünen Täler und die feinen, vielfarbigen Linien, die seine Städte miteinander verbanden. Es waren keine Straßen. Es waren die Adern einer Technologie, die über Jahrhunderte mit der Natur des Planeten verwachsen war.
 
-Am Fuß des Berges arbeitete Professor Talpa mit seinem Team. Talpa war Archäologe. Mit Pinsel, Hammer und viel Geduld grub er die Kristalle aus, und sein Team schliff sie, bis jeder Stein klar war. Jeder geschliffene Stein trug eine Wahrheit in sich: „Benni ist zu Hause.“ „Es ist Abend.“ „Das Fenster ist offen.“
+Die Bewohner Kaleidos waren eine intelligente Spezies, die den Menschen ein wenig ähnelte. Sie gingen aufrecht, hatten geschickte Hände, ein weiches Fell, einen Schweif und ein Horn. Manche waren groß, andere klein. Ihre Felle trugen die Farben von Wäldern, Steinen, Ozeanen und fernen Nebeln. Sie lebten in Familien, verliebten sich, lernten voneinander und hatten ganz unterschiedliche Träume.
 
-Damit die Sonne und der Berg sich verstehen, gibt es Orbis. Orbis kreist wie ein Mond unermüdlich zwischen der Sonne und dem Berg hin und her. Er bringt die Neuigkeiten der Sonne zum Berg und erzählt der Sonne, was der Berg weiß.
+Im Weltraum nahe Kaleido befand sich Atlas. Er war kein Mond und keine Sonne, sondern eine gewaltige künstliche Raumstation von der Größe Jupiters. In seinen zahllosen Kammern liefen Verbindungen zu Geräten einer fernen Welt zusammen. Atlas konnte beobachten, ob sich dort ein Fenster öffnete, ein Raum abkühlte oder ein Bildschirm eingeschaltet wurde. Er konnte auch eine Lampe dimmen oder eine Heizung steuern. Aber welche dieser Dinge gerade sinnvoll waren, das entschieden andere.
 
-Rund um den Berg liegt das Land Kaleido, mit Wiesen, Feldwegen und Straßen. Das Land hat auch eine Gestalt: Wer Kaleido begegnet, trifft eine ruhige Frau mit einem Kaleidoskop. Darin sieht sie alles, was im Land geschieht, als schönes Muster. In ihrer dunklen Mähne funkeln kleine Splitter aus dem Berg Prisma.
+## Der Berg Prisma
 
-Im Land liegt die kleine Stadt Cosmo. Dort wohnt die Herde, und jedes Einhorn hat sein eigenes Haus. Wer die Stadt besucht, kann bei jedem Einhorn hineinschauen, sehen, was es gerade tut, und ihm sagen, wie man es gern hätte. Jeden Tag bringt Talpas Team die geschliffenen Steine in die Stadt. Die Einhörner lesen darin, was in der Welt los ist, und entscheiden, was zu tun ist.
+Im Zentrum der Wissenschaftsstadt Cosmo erhob sich ein Berg namens Prisma. Unter seinem Fels verbarg sich ein Forschungszentrum. Tief im Inneren befand sich eine riesige Kristallkammer, in der jede neue Beobachtung Spuren hinterließ. Einige Nachrichten kamen von Atlas, andere von unmittelbar angeschlossenen Messstationen.
 
-Jedes Einhorn hat eine Aufgabe, eine eigene Farbe und einen Edelstein, der in seinem Werkzeug steckt:
+Professor Talpa leitete das Forschungszentrum. Mit seinem Team untersuchte er die Kristalle, verglich ihre Signale und entschlüsselte das, was die Beobachtungen über die Welt aussagten. So wusste er beispielsweise, wann es Abend wurde oder ob jemand zu Hause war. Manche Kristalle waren klar, andere trüb, manche enthielten nur eine ältere Erinnerung. Talpa kannte den Unterschied. Wenn er etwas nicht wusste, behauptete er nicht das Gegenteil.
 
-- Anima spürt, wer zu Hause ist. Ein Karneol glüht in ihrer Lupe.
-- Calora sorgt für Wärme. Ein Rubin sitzt mitten im Drehknopf seines Thermostats.
-- Luma macht Licht. In ihrer Glühbirne leuchtet ein Citrin.
-- Umbra schenkt Schatten, wenn die Sonne zu grell ist. Ein Peridot schmückt seine Sonnenbrille.
-- Somnus bringt alle ins Bett und weckt sie wieder. Im Wecker funkelt ein Saphir.
-- Fabula erzählt Geschichten: Musik, Filme, Serien und Spiele. Ein Amethyst steckt in den Kopfhörern.
-- Porta wacht über die Tür. Im großen Schlüssel sitzt ein Tigerauge.
-- Mira zeigt allen an der Wand, was los ist. Ein Aquamarin ziert sein Tablet.
-- Voltus prüft jede Steckdose, gewissenhaft wie ein alter Elektromeister. Im Schalter seiner Steckdosenleiste glitzert ein Sonnenstein.
-- Kalenda kennt jeden Termin. Ein Stück Jade hält ihren Kalender zusammen.
+Unterhalb der Kristallkammer lag ein Archiv. Es bewahrte die Geschichte des Wissens, sodass Talpa auch später noch nachvollziehen konnte, was sich wann verändert hatte.
 
-Am Rand der Stadt steht ein Leuchtturm. Wenn ein Einhorn etwas entschieden hat, bringt es seinen Stein dorthin. Der Leuchtturm hält ihn vor seine Flamme, und ein Lichtstrahl in der Farbe des Steins steigt zur Sonne auf. Die Sonne sieht den Strahl und tut, worum sie gebeten wird: Sie macht Licht, dreht die Heizung auf oder öffnet die Tür. An der Farbe des Strahls erkennt jeder, welches Einhorn ihn geschickt hat. Und alles, was geschieht, schreibt der Leuchtturmwärter in sein Logbuch.
+Am Ausgang des Forschungszentrums befand sich das Informationszentrum Orbis. Dort arbeitete die gleichnamige Bibliothekarin. Mit ihren digitalen Katalogen wusste sie, welches Institut welche Nachrichten benötigte. Sie übermittelte die Erkenntnisse an die richtigen Arbeitsplätze. Die ursprünglichen Wahrheiten blieben im Berg. Auch wenn zehn Institute dieselbe Information lasen, gab es sie nur einmal als maßgebliches Wissen.
 
-So arbeiten alle zusammen: Die Sonne scheint, der Berg wächst, Talpa gräbt Wahrheiten aus, Orbis hält Sonne und Berg verbunden, die Einhörner in Cosmo entscheiden, und der Leuchtturm sagt es der Sonne.
+## Die Herde von Cosmo
 
-Und wenn eines Tages ein neues Einhorn nach Kaleido kommt, sucht es sich eine Farbe, einen Edelstein für sein Werkzeug und eine Aufgabe, die noch niemand hat, und bekommt ein eigenes Haus in Cosmo.
+Rund um den Berg lebten und arbeiteten die Mitglieder der Herde. Jedes Einhorn besaß eine eigene Begabung, ein Fachgebiet und einen besonderen Resonanzkristall. Die Farbe und Form des Kristalls verrieten seine Aufgabe, nicht seine Herkunft.
 
----
+Anima las mit einem Karneol die Zeichen der Anwesenheit. Calora beschäftigte sich mit dem Wohlbefinden in den Räumen. Sein Rubin gehörte zur Klimaforschung. Luma liebte Licht in all seinen Farben und Formen. Ihr Citrin war in ein Instrument eingefasst, das Lichtmuster entwerfen konnte. Umbra arbeitete mit seinem Peridot daran, wie viel Licht und Sicht ein Raum bekommen sollte. Somnus erforschte mit einem Saphir die Rhythmen von Schlaf und Erwachen. Fabula liebte Geschichten, Bilder, Klänge und Spiele; sein Amethyst war das Herz seiner Medienkonsole. Porta achtete mit ihrem Tigerauge auf Zugänge. Voltus bewahrte mit seinem Sonnenstein den Überblick über elektrische Verbraucher. Mira entwarf mit seinem Aquamarin anschauliche Darstellungen; Kalenda machte mit ihrer Jade Zeiten und Termine verständlich.
 
-## Was das in echt bedeutet
+Es gab dort auch eine Repräsentantin, die den Namen des Planeten selbst trug: Kaleido. Ihr vielfarbiges Zeichen stand für die gemeinsame Heimat der Institute. Sie erinnerte die Herde daran, dass Unterschiede kein Hindernis für Zusammenarbeit sein mussten. Sie schrieb den Fachleuten aber nicht vor, wie sie ihre Arbeit zu erledigen hatten.
 
-| In der Geschichte | In echt |
-|---|---|
-| Sonne | Home Assistant, die Smart-Home-Zentrale mit allen Geräten und Sensoren |
-| Berg Prisma | Prisma, die App, die alle Messwerte sammelt und speichert |
-| Regen | Zigbee-Sensoren funken direkt an Prisma, auch wenn Home Assistant gerade neu startet |
-| Professor Talpa und sein Team | Prismas Logik, die aus Messwerten klare Wahrheiten macht (Talpa = die Figur von Prisma, das Team = interne Verarbeiter, nur Statisten) |
-| geschliffener Stein | eine Wahrheit, z. B. „jemand ist zu Hause“ |
-| Orbis | die Brücke zwischen Home Assistant und Prisma (bisher Traber) |
-| Land Kaleido + Figur Kaleido | Kaleido, die Plattform, auf der alle Einhörner laufen |
-| Stadt Cosmo | die Oberfläche von Kaleido, in der man jedes Einhorn ansehen und einstellen kann |
-| Einhörner | die einzelnen Module, die entscheiden (Heizung, Licht, Rollos …) |
-| Leuchtturm + Logbuch | der Kaleido-Kern: schickt die Entscheidungen an Home Assistant und protokolliert alles |
-| Farbe des Lichtstrahls | woran man erkennt, welches Modul eine Aktion ausgelöst hat |
+## Ein ganz gewöhnlicher Filmabend
 
----
+Auf der Erde lebte Benni. Eines Abends setzte er sich aufs Sofa und startete einen Film. Atlas bemerkte, dass sich etwas verändert hatte, und leitete die Beobachtungen an Prisma weiter.
 
-## Anhang für die Umsetzung
+Talpas Team untersuchte die eintreffenden Signale. Sobald genug verlässliche Hinweise vorlagen, konnte es feststellen, dass Benni einen Film schaute. Orbis schickte diese Nachricht an die Institute, die sich dafür interessierten.
 
-### Die Herde
+Fabula sah auf seiner Konsole nach, was der Medienabend für seine eigenen Aufgaben bedeutete. Luma entwarf eine passende Lichtstimmung. Calora überprüfte, ob das Raumklima angenehm war; allein die Nachricht vom Film bedeutete noch nicht, dass er die Heizung verändern musste. Somnus berücksichtigte den Abend bei seinen Überlegungen zum Schlafrhythmus. Die vier hatten dieselbe Nachricht erhalten, aber sie mussten nicht alle dasselbe tun. Manche kamen sogar zu dem Ergebnis, dass sich überhaupt nichts ändern sollte.
 
-| Name | bisher | Aufgabe | Stein | Mähnenfarbe | Werkzeug (mit Stein) |
-|---|---|---|---|---|---|
-| Professor Talpa | Wuschel/Prisma-Figur | Archäologe am Berg Prisma | Bergkristall | Regenbogen | Pinsel und kleiner Hammer; legt Kristalle frei |
-| Kaleido | – | Avatar des Landes | Splitter aus allen Farben | tiefes Dunkelpetrol mit Kristallsplittern | Kaleidoskop aus Messing |
-| Orbis | Traber | HA-Brücke | Mondstein | Silber mit buntem Schimmer `#A7B1B8` | Kuriertasche mit Nachrichten |
-| Anima | Schnüffel | Anwesenheit | Karneol | Orange `#E8893A` | Lupe |
-| Calora | Kuschel | Klima | Rubin | Himbeerrot `#B8396B` | Thermostat-Drehknopf |
-| Luma | Funkel + Pinsel | Licht | Citrin | Zitronengelb `#D9CB2E` | Glühbirne |
-| Umbra | Blinzel | Rollos | Peridot | Moos-/Olivgrün `#74873A` | Sonnenbrille |
-| Somnus | Schlummer | Schlaf/Wecken | Saphir | Blau `#4A78C2` | Wecker (dazu Kissen) |
-| Fabula | Träller | Media (Musik, Film, Serie, Gaming) | Amethyst | Violett `#8E6CC8` | Kopfhörer (dazu Popcorn-Eimer) |
-| Porta | Pförtchen | Tür | Tigerauge | Braun `#9A6B45` | großer alter Schlüssel |
-| Mira | Tabby | Wandtablet | Aquamarin | Aqua `#45BFC2` | Tablet |
-| Voltus | Pluggy | Steckdosen | Sonnenstein | Kupfer | Steckdosenleiste (dazu Klemmbrett) |
-| Kalenda | Callie | Kalender | Jade | Silber mit jadegrünen Strähnen, Jade `#3FA98C` | Terminkalender mit Stift |
+Ihre Pläne schickten die Fachleute an das Herz ihres Planeten. Dort, tief unter Cosmo, befand sich der Kaleido-Kern. Er überprüfte, ob jedes Institut für die Dinge zuständig war, die es verändern wollte, und ob seine Aufträge erlaubt waren. Er entschied nicht, welche Farbe Luma wählen sollte. Das war ihre Aufgabe.
 
-Orte ohne Figur: Berg Prisma, Stadt Cosmo, Leuchtturm. Cosmo als Hund ist entfallen; der Name lebt als Stadt weiter. Pinsel geht in Luma auf.
+Aus dem Planetenkern wuchs eine gewaltige Kristallstruktur bis an die Oberfläche. Sie war mit den Adern des Planeten verbunden und öffnete sich zum Weltraum wie ein riesiges organisches Kommunikationsorgan: der Transmissionskristall.
 
-### Bestehende Figuren (Aussehen übernehmen, nur Name, Stein und Werkzeug anpassen)
+Als Lumas Auftrag geprüft war, wanderte ein goldgelbes Signal durch den Kristall hinauf zu Atlas. Kurz darauf dimmte sich auf der Erde das Licht. Atlas meldete die Annahme des Auftrags. Ob die Lampe tatsächlich den gewünschten Zustand erreicht hatte, zeigte erst eine neue Beobachtung, die zu Prisma zurückkehrte.
 
-| Name | Ausstrahlung / Alter | Statur | Frisur | Outfit / Pose |
-|---|---|---|---|---|
-| Professor Talpa | dezent männlich, ca. 30 | mittelgroß | wild, voluminös, fluffig, Regenbogen | **neu:** Archäologe – Arbeitsweste mit Taschen, hochgekrempelte Ärmel, robuste Hose; legt mit dem Pinsel einen Kristall im Fels frei. Kein breitkrempiger Hut, keine Peitsche (sonst Indiana Jones). Für Szenenbilder optional sein Team (kleine Einhörner, die Steine schleifen) |
-| Kaleido | weiblich, elegant, ca. 45 | mittelgroß, anmutig | kinnlanger Bob mit zwei dünnen Zöpfen, an den Enden Kristallsplitter | anthrazit Strickjacke, dunkle Bluse, dunkle Hose, Mosaik-Schal; schaut durch ein Kaleidoskop, andere Hand einladend geöffnet. Vorhandenes Bild gut, nur die Perlen werden Kristallsplitter |
-| Orbis | dezent weiblich, Anfang 20 | groß, lange Beine, sportlich | hoher Pferdeschwanz | Laufshirt petrol, Laufshorts über Tights; rennt nach rechts |
-| Anima | androgyn, ca. 40 | mittelgroß, schlank | zurückgekämmt, Seitenscheitel | dunkelsandfarbener Trenchcoat mit orangem Futter; späht nach links durch die Lupe |
-| Calora | dezent männlich, ca. 50, väterlich | mittelgroß, gemütlich-kräftig | kurz, leicht zerzaust | dunkler Bordeaux-Strickpulli, Petrol-Schal, braune Cordhose; hält den Drehknopf mit beiden Händen |
-| Luma | dezent weiblich, Ende 20 | groß, kräftig, anpackend | dicker Zopf über der Schulter | anthrazit T-Shirt und Arbeitshose, Lederschürze mit Werkzeuggürtel; hält die Glühbirne hoch (nur die Birne leuchtet) |
-| Umbra | dezent männlich, Mitte 20 | mittelgroß | mittellang, Pony über einem Auge | dunkelsandfarbene Jacke, dunkle Jeans; schirmt die Augen mit der Hand gegen die Sonne ab |
-| Somnus | androgyn, junger Erwachsener ca. 20 | groß, schlaksig | verstrubbelt unter der Schlafmütze | Petrol-Schlafanzug mit Monden, Schlafmütze; Kissen und Wecker, reibt sich ein Auge |
-| Fabula | androgyn, Anfang 20 | klein, schlank | kurz, asymmetrisch | anthrazit Bomberjacke mit violettem Futter, Kopfhörer um den Hals, Popcorn-Eimer; wiegt sich zur Musik |
-| Porta | dezent weiblich, über 60, Lesebrille | groß, sehr aufrecht | Dutt unter der Mütze | Petrol-Portiersuniform mit Messingknöpfen, knielanger Rock; dreht den Schlüssel in der Luft |
-| Mira | Junge | – | – | spielt mit einem Tablet |
-| Voltus | Opa-Elektromeister, graue Strähnen, Bart | korpulent, gemütlich | ordentlich gekämmt | Kupferhorn (Ausnahme); Klemmbrett, Brief von Orbis, Steckdosenleiste |
-| Kalenda | weiblich, Mitte 30 | groß, kräftig, kurvig | lange volle Wellen, Seitenscheitel | anthrazit Blazer, Petrol-Bluse mit bunter Blumenstickerei, goldene Creolen; kreist im Kalender einen Tag ein |
+Und Benni? Er hatte davon nichts gesehen. Er saß einfach auf seinem Sofa, schaute seinen Film und genoss den Abend.
 
-### Regeln für alle Figuren
+## Als einmal die Verbindung verstummte
 
-- Menschenähnlicher Körper mit Händen, Einhornkopf, cremeweißes Fell, golden gedrehtes Horn (Ausnahme Voltus: Kupfer), braune Augen, sichtbare Hufe (keine Schuhe), Hose oder Rock.
-- Moderner Animationsfilm-Stil, sauber, weiches Licht; Erwachsenen-/Jugendproportionen, nicht chibi.
-- Kleidung in ruhigen Grundtönen (Petrol, Anthrazit, Lederbraun, dunkles Sand), Mähnenfarbe nur als kleiner Akzent. Nie Creme, Weiß oder Hellbeige in der Kleidung. Keine Streifen, keine markenähnlichen Logos.
-- Gestickter Patch links auf der Brust = das Icon des Einhorns.
-- Der Edelstein sitzt **im Werkzeug**, nicht lose in der Hand.
-- Ganzkörper, freigestellt (PNG mit Transparenz), kein Boden, kein Schatten, kein Leuchten um die Figur, kein Text.
-- Stilvorlage ist jeweils ein vorhandenes Herdenbild.
+An einem anderen Abend erreichten Prisma keine neuen Nachrichten. Die Kristalle wurden trüb. Talpa wusste, dass eine Erinnerung an einen früheren Zustand nicht automatisch beschrieb, was gerade geschah.
 
-### Regeln für die Icons
+Als auch der Informationsweg nach Cosmo unterbrochen war, hielt der Planetenkern neue Aufträge zurück. Die Fachleute warteten auf einen vollständigen aktuellen Überblick. Sie spielten später nicht einfach ihre alten Pläne ab, sondern prüften erneut, was jetzt sinnvoll war. Und als eines Tages Lumas Arbeitsplatz ausfiel, mussten die anderen Institute nicht ebenfalls schließen.
 
-- Petrol-Kachel `#0F5C66` mit abgerundeten Ecken, 1254 × 1254 px, flacher, sauberer Stil, kein Leuchten, kein Text.
-- Motiv: das cremefarbene Werkzeug mit dem eingesetzten Edelstein in dessen Farbe.
-- Prisma (App): ein Berg, aus dessen Fels farbige Kristalle ragen.
-- Kaleido: Sechseck aus sechs farbigen Dreiecken (Rot, Orange, Gelb, Grün, Blau, Violett) mit cremefarbenen Stegen und Punkt in der Mitte (vorhanden).
-- Cosmo (Oberfläche): eine kleine Stadtsilhouette aus bunten Häusern, optional mit Leuchtturm.
+Auch solche Abende gehörten zur Arbeit der Herde. Sie hatten gelernt, dass Zuverlässigkeit nicht bedeutete, immer etwas zu tun. Manchmal bestand ihre beste Leistung darin, nichts zu verändern.
 
-### Hinweise aus der Erfahrung mit ChatGPT
+## Ein Platz für neue Ideen
 
-- Prompts auf Englisch, je Figur ein vollständiger Prompt, keiner baut auf einem anderen auf.
-- Nicht nachbessern lassen, lieber neu erzeugen; beim Nachbessern geht oft der transparente Hintergrund verloren.
-- Keine Namen echter Personen oder bekannter Figuren in Prompts (Bildfilter).
-- Junge Figuren nie als Teenager in Schlafkleidung beschreiben (Filter); Somnus ist ein junger Erwachsener.
-- Kein Dreiecksprisma mit Lichtstrahl und Regenbogen auf schwarzem Grund (bekanntes Albumcover).
+Immer wieder kamen neue Mitglieder nach Cosmo. Sie brachten eigene Fähigkeiten, Geschichten und Wünsche mit. Bevor ein neues Institut seine Arbeit aufnahm, prüften die Fachleute, welches Wissen es benötigte und welche Aufgaben es übernehmen durfte. Fehlten Erkenntnisse, erforschte Talpas Team sie zuerst.
 
-### Bewusst offen (nicht umsetzen)
+Und manchmal saß Benni bis tief in die Nacht vor seinem Computer. Er erfand neue Regeln, prüfte die Verbindungen, entwarf neue Kristalle und half seiner Herde, ihre Arbeit immer besser zu erledigen.
 
-- Reine Datenquellen-Integrationen (CMP, Media Art Wrapper, PSN, Stash, Nintendo, Discord, Fluxer-Status, evtl. Kalenda): Idee „Fundstellen“ ohne Einhorn, Entscheidung folgt separat.
-- Ob die Einhornzentrale umbenannt wird.
-- Ob Mira ein Kaleido-Plugin oder eine eigene Integration wird.
-- Archivierung des alten Repos `Levtos/cosmo` (Shepherd-Entwurf).
+Denn Kaleido war nicht einfach ein Planet voller Technik. Es war eine Welt, die er Stück für Stück erschuf, damit die Technik auf der Erde seinen Alltag begleiten konnte, ohne ständig seine Aufmerksamkeit zu verlangen.
+
+Und genau das machte Benni den ganzen Tag an seinem PC.
