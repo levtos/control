@@ -26,7 +26,7 @@
 
 ## Entscheidung
 
-1. **Kaleido-App.** Alle fachlichen Einhörner (u. a. Pinsel, Funkel, Schlummer,
+1. **Kaleido-App.** Alle fachlichen Einhörner (u. a. Pinsel, Funkel, Schlummer¹,
    Kuschel, Träller) laufen gemeinsam in einer eigenständigen
    Home-Assistant-App. Jedes Einhorn ist ein eigenes Modul (eigener Ordner)
    mit klarer Grenze; Änderungen und Tests betreffen nur das jeweilige Modul.
@@ -65,6 +65,11 @@
   eigenständige native Integrationen“, „kein gemeinsamer Docker- oder
   LXC-Backend-Ersatz“ und „eingefrorener Svelte-Stack“. Für die übrigen
   Integrationen bleibt ADR 0001 unverändert gültig.
+- ¹ **Schlummer/Somnus ist kein Kaleido-Modul** (Benni 15.12.2026,
+  [control#74](https://github.com/Levtos/control/issues/74)). Somnus ist der
+  Schlaf- und Weckbereich in Prisma ([prisma#286](https://github.com/levtos/prisma/issues/286)).
+  Die Folgen von Schlaf übernehmen die Fach-Plugins (Licht, Rollo, Medien).
+  Plugin-Grenzen und ADR-Struktur bleiben sonst unverändert.
 
 ## Folgen und Kosten
 
