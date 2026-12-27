@@ -117,6 +117,24 @@ release gate.
   design PR → Claude review → Go → build → Claude review → Go → release and
   installation.
 
+## Plugins: test early, build in chains
+
+Decided by Benni on 2026-12-27 for all plugins (Luma, Fabula, Somnus, Umbra and
+later ones).
+
+- What works is released as a beta and tried in daily use as soon as possible,
+  even while other packages are missing. No plugin waits for "all packages
+  done" before its first beta. Whether a beta stays in productive use is a
+  separate decision by Benni.
+- Open packages are assigned as **one chained assignment** wherever possible.
+  One Go covers the whole chain. It replaces the design PR and the separate Go
+  per package that "Large" asks for. Each package still ends with green CI, its
+  own merge, a CHANGELOG entry and a checkpoint on the Issue.
+- A blocked item does not stop the chain. The agent records it, finishes the
+  rest and continues with the next package that does not depend on it.
+- Claude reviews afterwards, at the latest before Benni installs a beta.
+- When a chain or package ends, Claude delivers the next prompt unasked.
+
 ## Tests and checks
 
 Locally only focused tests for the changed parts plus lint, format, and type
