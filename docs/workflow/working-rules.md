@@ -135,6 +135,20 @@ later ones).
 - Claude reviews afterwards, at the latest before Benni installs a beta.
 - When a chain or package ends, Claude delivers the next prompt unasked.
 
+## Diagnosis: use the MCP access first
+
+Decided by Benni on 2027-01-01 for Claude and Codex.
+
+- Questions about the running system ("why is this light on?") start with the
+  Kaleido MCP access: state, decisions, inputs, feedback and errors. Home
+  Assistant history and logs complete the picture. The browser comes last.
+- Findings name what was observed live and what is only assumed from code.
+- The access is read-only today. Once it offers actions, agents switch devices
+  or change settings through it only when Benni asks for it, never on their
+  own initiative.
+- Addresses, keys and the hub setup stay out of repositories and chats. If the
+  access is missing in a session, say so instead of working around it.
+
 ## Tests and checks
 
 Locally only focused tests for the changed parts plus lint, format, and type
